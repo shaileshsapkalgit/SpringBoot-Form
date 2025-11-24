@@ -28,6 +28,11 @@ public class EmployeeController {
         }
     }
 
+    @GetMapping("/hello")
+    public String helloWorld() {
+        return "Hello World!";
+    }
+
 
     static class ApiResponse {
         public String message;
